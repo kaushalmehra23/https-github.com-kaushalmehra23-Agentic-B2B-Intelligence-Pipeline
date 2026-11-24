@@ -1,0 +1,108 @@
+/* MessageBubble.css */
+.message-bubble-wrapper {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  max-width: 75%;
+  animation: fadeIn 0.3s ease;
+}
+
+.message-bubble-wrapper.user {
+  margin-left: auto;
+  flex-direction: row-reverse;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a2e;
+  color: #a0a0b8;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.message-bubble-wrapper.user .message-icon {
+  background-color: rgba(45, 212, 191, 0.1);
+  color: #2dd4bf;
+}
+
+.message-content-bubble {
+  padding: 1rem;
+  border-radius: 12px;
+  color: #e0e0e8;
+  font-size: 1rem;
+  line-height: 1.5;
+  background-color: #12121a;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.message-bubble-wrapper.user .message-content-bubble {
+  background-color: rgba(45, 212, 191, 0.08);
+  border-color: rgba(45, 212, 191, 0.2);
+}
+
+.message-text {
+  white-space: pre-wrap;
+}
+
+.message-markdown p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.message-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+.message-markdown code {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.9em;
+}
+
+.message-markdown pre {
+  background-color: #0a0a0f;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 1rem;
+}
+
+.message-markdown pre code {
+  background-color: transparent;
+  padding: 0;
+}
+
+.message-markdown ul,
+.message-markdown ol {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-left: 1.5rem;
+}
+
+.message-markdown h1,
+.message-markdown h2,
+.message-markdown h3,
+.message-markdown h4 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #fff;
+}

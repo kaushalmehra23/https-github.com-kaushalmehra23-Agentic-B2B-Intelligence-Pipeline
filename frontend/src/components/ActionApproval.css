@@ -1,0 +1,455 @@
+/* ActionApproval.css */
+
+/* ─── Container ──────────────────────────────────────── */
+
+.action-approval-container {
+  max-width: 800px;
+  margin: 1rem auto;
+}
+
+.approval-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: 1.25rem 1.5rem;
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.06), rgba(251, 191, 36, 0.02));
+  border: 1px solid rgba(251, 191, 36, 0.15);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.approval-header-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(251, 191, 36, 0.1);
+  color: var(--warning);
+  flex-shrink: 0;
+}
+
+.approval-header-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.approval-title {
+  font-size: var(--font-md);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.approval-subtitle {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ─── Action Cards List ──────────────────────────────── */
+
+.action-cards-list {
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid rgba(251, 191, 36, 0.15);
+  border-right: 1px solid rgba(251, 191, 36, 0.15);
+  border-bottom: 1px solid rgba(251, 191, 36, 0.15);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  overflow: hidden;
+}
+
+/* ─── Action Card ────────────────────────────────────── */
+
+.action-card {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.action-card:last-child {
+  border-bottom: none;
+}
+
+.action-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.action-card-header:hover {
+  background-color: var(--bg-elevated);
+}
+
+.action-header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.action-icon-wrapper {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-muted);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.action-header-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.action-type-label {
+  font-size: var(--font-base);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.action-tier-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: var(--font-xs);
+  font-weight: 500;
+  padding: 0.15rem 0.5rem;
+  border-radius: 99px;
+  width: fit-content;
+}
+
+.action-tier-badge.tier-safe {
+  background: rgba(52, 211, 153, 0.1);
+  color: var(--success);
+}
+
+.action-tier-badge.tier-caution {
+  background: rgba(251, 191, 36, 0.1);
+  color: var(--warning);
+}
+
+.action-tier-badge.tier-danger {
+  background: rgba(248, 113, 113, 0.1);
+  color: var(--error);
+}
+
+.action-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.confidence-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+}
+
+.confidence-value {
+  font-size: var(--font-base);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.confidence-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.expand-toggle {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0.25rem;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast);
+}
+
+.expand-toggle:hover {
+  color: var(--text-primary);
+}
+
+/* ─── Card Body ──────────────────────────────────────── */
+
+.action-card-body {
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, opacity 0.2s ease;
+}
+
+.action-card-body.expanded {
+  max-height: 2000px;
+  opacity: 1;
+}
+
+.action-card-body.collapsed {
+  max-height: 0;
+  opacity: 0;
+}
+
+.action-section {
+  padding: 0 1.25rem 1rem;
+}
+
+.section-label {
+  display: block;
+  font-size: var(--font-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.section-text {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ─── Critic Review Inline ───────────────────────────── */
+
+.critic-review-inline {
+  margin: 0 1.25rem 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  border-left: 3px solid;
+}
+
+.critic-review-inline.approved {
+  background: rgba(52, 211, 153, 0.05);
+  border-left-color: var(--success);
+}
+
+.critic-review-inline.flagged {
+  background: rgba(248, 113, 113, 0.05);
+  border-left-color: var(--error);
+}
+
+.critic-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--font-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.35rem;
+}
+
+.critic-review-inline.approved .critic-badge {
+  color: var(--success);
+}
+
+.critic-review-inline.flagged .critic-badge {
+  color: var(--error);
+}
+
+.critic-reasoning {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.critic-issues {
+  margin: 0.5rem 0 0;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.critic-issues li {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+/* ─── Action Details ─────────────────────────────────── */
+
+.action-details {
+  margin: 0 1.25rem 1rem;
+  background: var(--bg-base);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.detail-row {
+  display: flex;
+  align-items: flex-start;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid var(--border);
+  gap: 1rem;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row-body {
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.detail-label {
+  font-size: var(--font-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  min-width: 80px;
+  flex-shrink: 0;
+  padding-top: 0.15rem;
+}
+
+.detail-value {
+  font-size: var(--font-sm);
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.detail-value.mono {
+  font-family: 'SF Mono', 'Fira Code', monospace;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-xs);
+}
+
+.detail-value.status-tag {
+  background: var(--accent-muted);
+  color: var(--accent);
+  padding: 0.15rem 0.6rem;
+  border-radius: 99px;
+  font-size: var(--font-xs);
+  font-weight: 600;
+}
+
+.detail-body-text {
+  font-size: var(--font-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+/* ─── Edit Inputs ────────────────────────────────────── */
+
+.detail-edit-input {
+  flex: 1;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-focus);
+  border-radius: var(--radius-sm);
+  padding: 0.4rem 0.6rem;
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-sm);
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.detail-edit-input:focus {
+  border-color: var(--accent);
+}
+
+.detail-edit-textarea {
+  width: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-focus);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-sm);
+  line-height: 1.5;
+  resize: vertical;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.detail-edit-textarea:focus {
+  border-color: var(--accent);
+}
+
+/* ─── Action Buttons ─────────────────────────────────── */
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem 1.25rem;
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-sm);
+  font-weight: 500;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-approve {
+  background: rgba(52, 211, 153, 0.1);
+  color: var(--success);
+  border-color: rgba(52, 211, 153, 0.2);
+}
+
+.btn-approve:not(:disabled):hover {
+  background: rgba(52, 211, 153, 0.2);
+  border-color: rgba(52, 211, 153, 0.4);
+}
+
+.btn-edit {
+  background: rgba(251, 191, 36, 0.1);
+  color: var(--warning);
+  border-color: rgba(251, 191, 36, 0.2);
+}
+
+.btn-edit:not(:disabled):hover {
+  background: rgba(251, 191, 36, 0.2);
+  border-color: rgba(251, 191, 36, 0.4);
+}
+
+.btn-reject {
+  background: rgba(248, 113, 113, 0.1);
+  color: var(--error);
+  border-color: rgba(248, 113, 113, 0.2);
+}
+
+.btn-reject:not(:disabled):hover {
+  background: rgba(248, 113, 113, 0.2);
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+.btn-cancel {
+  background: transparent;
+  color: var(--text-secondary);
+  border-color: var(--border);
+}
+
+.btn-cancel:hover {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+}
