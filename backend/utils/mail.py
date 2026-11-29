@@ -40,7 +40,7 @@ async def send_conf_email(emails: List[EmailStr]) -> Dict:
 async def send_email(email_data: AnyAction) -> None:
     mail_body = email_data.get("body")
     # mail_recipients = email_data.get("to_email")
-    mail_recipients = ['divyanshy23@iitk.ac.in']
+    mail_recipients = ["kaushalm23@iitk.ac.in"]
     mail_subject = email_data.get("subject")
 
     message = MessageSchema(
