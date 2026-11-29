@@ -234,7 +234,7 @@ Vantage relies on a highly structured, relational foundation to ground the LLM's
 
 ```bash
 # Clone the repository
-git clone https://github.com/divyansh-iitk/Vantage.git
+git clone https://github.com/kaushalmehra23/https-github.com-kaushalmehra23-Agentic-B2B-Intelligence-Pipeline.git Vantage
 cd Vantage
 
 # Install dependencies with uv
@@ -296,4 +296,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-**Built by [Divyansh Yadav](https://github.com/divyansh-iitk)** · If you find this project interesting or helpful, consider giving it a ⭐!
+**Built by [Kaushal Mehra](https://github.com/kaushalmehra23)** · If you find this project interesting or helpful, consider giving it a ⭐!
