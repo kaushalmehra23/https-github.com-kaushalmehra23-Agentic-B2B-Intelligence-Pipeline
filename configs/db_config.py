@@ -2,7 +2,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    db_user: str = "divyanshyadav"
+    db_user: str = "kaushalmehra"
     DB_PASSWORD: str 
     db_host: str = "localhost"
     db_port: int = 5432
